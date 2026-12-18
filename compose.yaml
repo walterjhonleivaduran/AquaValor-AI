@@ -1,0 +1,30 @@
+name: aquavalor-ai
+services:
+  app:
+    image: aquavalor-ai:${AQUAVALOR_VERSION:-1.0.0}
+    build: .
+    platform: linux/amd64
+    ports:
+      - "127.0.0.1:${AQUAVALOR_PORT:-8501}:8501"
+    environment:
+      MVP_GUARD_MODE: "${MVP_GUARD_MODE:-strict}"
+    volumes:
+      - "${AQUAVALOR_DATA:-./data}:/app/data:ro"
+      - "${AQUAVALOR_MODELS:-./models}:/app/models:ro"
+      - "${AQUAVALOR_RESULTS:-./evaluation/results}:/app/evaluation/results:ro"
+    security_opt:
+      - no-new-privileges:true
+  ingesta:
+    image: aquavalor-ai:${AQUAVALOR_VERSION:-1.0.0}
+    build: .
+    platform: linux/amd64
+    profiles: ["administracion"]
+    volumes:
+      - "${AQUAVALOR_DATA:-./data}/raw:/app/data/raw:ro"
+      - "${AQUAVALOR_DATA:-./data}/derived:/app/data/derived"
+      - "${AQUAVALOR_DATA:-./data}/manifests:/app/data/manifests"
+      - "${AQUAVALOR_DATA:-./data}/staging:/app/data/staging"
+      - "${AQUAVALOR_MODELS:-./models}:/app/models:ro"
+    security_opt:
+      - no-new-privileges:true
+    command: ["python", "-m", "scripts.ingest", "--domain", "all"]

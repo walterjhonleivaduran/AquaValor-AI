@@ -1,0 +1,102 @@
+{
+  "qwen": {
+    "repo": "ggml-org/Qwen3-4B-GGUF",
+    "revision": "2f3b082b1356a6123f7ed71e65aea340da25d53c",
+    "license": "Apache-2.0",
+    "directory": ".",
+    "files": [
+      {
+        "name": "Qwen3-4B-Q4_K_M.gguf",
+        "sha256": "ab27b9bfa375a178d6cba48f3ad892b94b7739659dcc7aae8058ce0ffed6b328",
+        "size": 2497280640
+      }
+    ]
+  },
+  "e5": {
+    "repo": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "license": "MIT",
+    "directory": "multilingual-e5-small",
+    "files": [
+      {
+        "name": "1_Pooling/config.json",
+        "size": 200,
+        "git_blob": "acbd4014202bf4dbc6c03229bcbeef7c4feafb58"
+      },
+      {
+        "name": "config.json",
+        "size": 655,
+        "git_blob": "60a2a84020f1d74cc53ea9e8c4e91cf4af6c2b68"
+      },
+      {
+        "name": "model.safetensors",
+        "size": 470641600,
+        "sha256": "1a55775f53449dac10a2bcbc312469fac40b96d53198c407081a831f81c98477"
+      },
+      {
+        "name": "modules.json",
+        "size": 387,
+        "git_blob": "ac2039abdf6ff023b27c919bb9675cfe378cb10f"
+      },
+      {
+        "name": "sentence_bert_config.json",
+        "size": 57,
+        "git_blob": "4eca68d85ecd3034cf4174d8a4033a75344ea62d"
+      },
+      {
+        "name": "sentencepiece.bpe.model",
+        "size": 5069051,
+        "sha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865"
+      },
+      {
+        "name": "special_tokens_map.json",
+        "size": 167,
+        "git_blob": "e0b1d18ecd0ae4ff1d47bd297d910c0cf83e504b"
+      },
+      {
+        "name": "tokenizer.json",
+        "size": 17082730,
+        "sha256": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39"
+      },
+      {
+        "name": "tokenizer_config.json",
+        "size": 443,
+        "git_blob": "059214673d9d6d2ee319411e2ffec8c024b816d5"
+      }
+    ]
+  },
+  "prompt_guard": {
+    "repo": "meta-llama/Llama-Prompt-Guard-2-86M",
+    "revision": "a8ded8e697ce7c355e395a0df51f94adb4a2fd27",
+    "license": "Llama 4 Community License",
+    "gated": true,
+    "directory": "prompt-guard-2-86m",
+    "files": [
+      {
+        "name": "config.json",
+        "size": 871,
+        "git_blob": "523fd77f2094749c94c3cec5f1230508c54d71d5"
+      },
+      {
+        "name": "model.safetensors",
+        "size": 1115268200,
+        "sha256": "e72017dbbe89c1232dcbc4a74ce0c389db5b468c42afd05850347b2a8c5f6b09"
+      },
+      {
+        "name": "special_tokens_map.json",
+        "size": 286,
+        "git_blob": "2c9cb07c8fdeeb5ac3ceafb170592e990b204dcd"
+      },
+      {
+        "name": "tokenizer.json",
+        "size": 16351353,
+        "sha256": "3e7e96867c2acdd575f0862c74822e05d1d15b93d9d9a4a2144b1ce83ae3339f"
+      },
+      {
+        "name": "tokenizer_config.json",
+        "size": 19674,
+        "git_blob": "58c511edbc1ccdea19453c3a8ecd838fd42bc917"
+      }
+    ]
+  }
+}

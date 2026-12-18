@@ -1,0 +1,5 @@
+trade_series:
+  domain: econ
+  default_limit: 12
+  max_limit: 50
+  description: Serie de importación UE desde Perú, por partida HS y mes, de la copia Eurostat S004.

@@ -1,0 +1,3 @@
+id,category,route,scientific_name,name_en,name_es,source_url
+CHEBI:29108,substance,,,calcium(2+),,http://purl.obolibrary.org/obo/CHEBI_29108
+CHEBI:26710,substance,,,sodium chloride,,http://purl.obolibrary.org/obo/CHEBI_26710

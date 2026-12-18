@@ -1,0 +1,13 @@
+chunk_size: 800
+chunk_overlap: 100
+max_query_chars: 2000
+document_k: 10
+fused_k: 5
+rrf_k: 60
+max_retries: 2
+time_budget_seconds: 210
+e5_batch: 16
+llm_context: 4096
+llm_threads: 6
+guard_threshold: 0.5
+guard_mode: strict

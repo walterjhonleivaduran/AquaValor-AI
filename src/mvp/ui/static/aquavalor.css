@@ -1,0 +1,162 @@
+
+:root {
+    --av-ink: #172e35;
+    --av-teal: #1b5858;
+    --av-muted: #516565;
+    --av-paper: #f8f8f2;
+    --av-line: #d9e2dc;
+    --av-gold: #a27630;
+}
+[data-testid="stAppViewContainer"], [data-testid="stHeader"] {
+    background: var(--av-paper);
+    color: var(--av-ink);
+}
+[data-testid="stMainBlockContainer"] {
+    max-width: 1100px;
+    padding-top: 2.85rem;
+    padding-bottom: 1.5rem;
+}
+[data-testid="stBottom"] > div {
+    background: var(--av-paper);
+}
+[data-testid="stBottomBlockContainer"] {
+    max-width: 1100px;
+}
+[data-testid="stChatInput"] textarea {
+    color: var(--av-ink);
+}
+[data-testid="stChatInput"], [data-testid="stTextArea"], [data-testid="stSelectbox"] {
+    color-scheme: light;
+}
+.av-hero {
+    padding: 1.35rem 1.5rem 1.3rem;
+    border: 1px solid var(--av-line);
+    border-radius: 18px;
+    background: radial-gradient(ellipse at 90% 0%, #dcebe5, transparent 58%), #f5f8f3;
+    display: flex;
+    flex-direction: column;
+    gap: .45rem;
+}
+.av-hero h1 {
+    margin: 0;
+    padding: 0;
+    color: var(--av-ink);
+    font: 500 clamp(2.65rem, 7vw, 4rem)/1.04 Georgia, Cambria, serif;
+    letter-spacing: -.055em;
+}
+.av-hero-title {
+    display: flex;
+    align-items: center;
+    gap: .85rem;
+}
+.av-hero-title svg {
+    width: 2.55rem;
+    height: 2.55rem;
+    flex-shrink: 0;
+}
+.av-hero p {
+    margin: 0;
+    color: var(--av-muted);
+    max-width: 680px;
+}
+.av-hero .av-subtitle {
+    color: var(--av-teal);
+    font-weight: 650;
+    font-size: 1.04rem;
+}
+.av-hero .av-academic {
+    font-size: .75rem;
+    margin-top: .3rem;
+}
+[data-testid="stChatMessage"] {
+    background: transparent;
+    border: 1px solid var(--av-line);
+    border-radius: 16px;
+    padding: .95rem;
+}
+[data-testid="stChatMessage"]:has([data-testid="stChatMessageAvatarUser"]) {
+    background: #edf3ee;
+}
+[data-testid="stChatMessageContent"] {
+    min-width: 0;
+}
+[data-testid="stButton"] button {
+    border-radius: 9px;
+    font-weight: 550;
+}
+.av-card-title {
+    font: 500 1.35rem/1.2 Georgia, Cambria, serif;
+    color: var(--av-ink);
+    padding: 0;
+    margin: 0;
+}
+.av-rating {
+    display: inline-flex;
+    align-items: center;
+    gap: .42rem;
+    color: var(--av-muted);
+    font-size: .78rem;
+    flex-wrap: wrap;
+}
+.av-rating svg {
+    width: 5.7rem;
+    height: 1rem;
+}
+.av-tag {
+    justify-self: start;
+    display: inline-block;
+    border-radius: 5px;
+    background: #e7f0eb;
+    color: #1d4d49;
+    padding: .18rem .45rem;
+    font-size: .74rem;
+    font-weight: 650;
+}
+.av-card-art {
+    background: #e5eee8;
+    border-radius: 10px;
+}
+.av-card-art svg {
+    display: block;
+    margin-inline: auto;
+    width: min(100%, 420px);
+    height: 96px;
+    border-radius: 10px;
+    background: #e5eee8;
+}
+.av-steps {
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: .35rem;
+    column-gap: .35rem;
+    margin: .35rem 0;
+    padding: 0;
+    list-style: none;
+}
+.av-steps li {
+    display: flex;
+    align-items: center;
+    gap: .32rem;
+    color: var(--av-teal);
+    font-size: .81rem;
+}
+.av-steps li span {
+    padding: .28rem .5rem;
+    border: 1px solid var(--av-line);
+    background: #f0f5ef;
+    border-radius: 5px;
+}
+@media (max-width: 640px) {
+    [data-testid="stMainBlockContainer"] {
+        padding-left: .85rem;
+        padding-right: .85rem;
+        padding-top: 2.7rem;
+    }
+    .av-hero {
+        padding: 1rem;
+    }
+    [data-testid="stChatMessage"] {
+        padding: .55rem;
+        gap: .4rem;
+    }
+}

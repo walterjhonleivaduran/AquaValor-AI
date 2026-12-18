@@ -1,0 +1,589 @@
+[
+  {
+    "id": "t_lote",
+    "route": "tilapia",
+    "title": "Gelatina por lotes",
+    "kind": "process",
+    "text": "Lava y pretrata la piel antes de extraer la gelatina en baño de agua. En el ensayo con tilapia del Nilo, la extracción duró una hora a 50 °C. El estudio comparó piel congelada y piel salada.",
+    "refs": [
+      "tech:D002:f88e77692496d89cdbf1"
+    ],
+    "anchors": [
+      "50 °C por uma hora",
+      "pH 3,0",
+      "por uma hora a 24 °C"
+    ],
+    "equipment": [
+      "recipiente de lavado y pretratamiento",
+      "balanza",
+      "baño de agua con control de temperatura",
+      "filtro al vacío"
+    ],
+    "conditions": "Piel congelada o salada. Pretratamiento del ensayo a pH 3 y 24 °C durante 1 h. Baño de agua a 50 °C durante 1 h.",
+    "tested_states": [
+      "congelad",
+      "salad"
+    ],
+    "pilot_priority": 3,
+    "product": "Gelatina de piel de tilapia",
+    "technology": "Extracción térmica por lotes",
+    "scale": "Laboratorio",
+    "steps": [
+      "Lavado",
+      "Pretratamiento",
+      "Extracción en baño térmico"
+    ]
+  },
+  {
+    "id": "t_piloto",
+    "route": "tilapia",
+    "title": "Gelatina con filtración al vacío",
+    "kind": "process",
+    "text": "Un estudio piloto extrajo la gelatina en agua a 45 °C durante 60 minutos y luego la filtró y concentró al vacío. Para obtener el producto seco empleó un liofilizador y un molino.",
+    "refs": [
+      "tech:D001:08dce336eaedd3b46861",
+      "tech:D001:08a849931defaa015a66",
+      "tech:D001:b741e3d527e4904254fd"
+    ],
+    "anchors": [
+      "45 °C",
+      "liofilizado",
+      "60 RPM",
+      "massa úmida das peles",
+      "17,50%"
+    ],
+    "equipment": [
+      "tanque con agitación y control térmico",
+      "filtro al vacío",
+      "concentrador al vacío",
+      "liofilizador",
+      "molino"
+    ],
+    "conditions": "Agua y piel pretratada en proporción piel:agua 1:4, 45 °C, 60 min y 60 rpm. Rendimiento de 17,5 % sobre piel húmeda.",
+    "pilot_priority": 2,
+    "product": "Gelatina de piel de tilapia",
+    "technology": "Extracción y concentración al vacío",
+    "scale": "Piloto",
+    "steps": [
+      "Extracción en agua",
+      "Filtración al vacío",
+      "Concentración al vacío",
+      "Liofilización",
+      "Molienda"
+    ]
+  },
+  {
+    "id": "t_ultra",
+    "route": "tilapia",
+    "title": "Gelatina asistida por ultrasonido",
+    "kind": "process",
+    "text": "Un ensayo preliminar aplicó ultrasonido después de un lavado y un pretratamiento alcalino y ácido. La extracción estudiada se hizo a 60 °C durante una hora. Para comparar este método con el baño de agua conviene medir rendimiento y calidad con la misma materia prima.",
+    "refs": [
+      "tech:D006:e585d107377519dfb823",
+      "tech:D006:0688bf98498fde1875e7",
+      "tech:D006:186715777a49b327a1d9"
+    ],
+    "anchors": [
+      "ultrasound-assisted extraction",
+      "60 °C for 1 h",
+      "55% dry gelatin",
+      "cleaned and dried tilapia skin",
+      "one independent extraction"
+    ],
+    "equipment": [
+      "recipiente de lavado y pretratamiento",
+      "equipo de ultrasonido",
+      "liofilizador"
+    ],
+    "conditions": "60 °C durante 1 h, ácido cítrico al 0,3 % y relación sólido:líquido 1:4 g/mL. Resultado preliminar de 55 % sobre piel limpia y seca, con una sola extracción.",
+    "pilot_priority": 1,
+    "product": "Gelatina de piel de tilapia",
+    "technology": "Extracción asistida por ultrasonido",
+    "scale": "Laboratorio",
+    "steps": [
+      "Lavado",
+      "Pretratamientos alcalino y ácido",
+      "Ultrasonido",
+      "Extracción térmica"
+    ]
+  },
+  {
+    "id": "a_enzima",
+    "route": "anchoveta",
+    "title": "Hidrolizado proteico",
+    "kind": "process",
+    "text": "El estudio piloto usó hidrólisis enzimática para romper las proteínas de los residuos frescos de anchoveta. Trabajó a 53 °C durante 60 minutos, con una relación agua a sustrato de 1:1 y 1,7 % de enzima para los residuos.",
+    "refs": [
+      "tech:D008:d43ba43a6727f467d054",
+      "tech:D008:db40e86037afe422abb7",
+      "tech:D008:c28acbab54c68a88327e",
+      "tech:D008:3c82f7c98baec8512f21",
+      "tech:D008:d8849a9a7b7f93d82239"
+    ],
+    "anchors": [
+      "53 °C, 60 min",
+      "1,7 % para los residuos",
+      "tanque de hidrólisis",
+      "Tricanter",
+      "maltodextrina"
+    ],
+    "pilot_priority": 3,
+    "tested_states": [
+      "fresc"
+    ],
+    "equipment": [
+      "molino",
+      "sistema de cocción",
+      "tanque de hidrólisis con control térmico",
+      "filtro",
+      "separador trifásico",
+      "secador por atomización"
+    ],
+    "conditions": "Residuos frescos. Hidrólisis a 53 °C durante 60 min, agua:sustrato 1:1 y 1,7 % de enzima.",
+    "product": "Hidrolizado proteico de anchoveta",
+    "technology": "Hidrólisis enzimática y secado por atomización",
+    "scale": "Piloto",
+    "steps": [
+      "Molienda",
+      "Cocción",
+      "Hidrólisis enzimática",
+      "Filtrado",
+      "Separación trifásica",
+      "Secado por atomización"
+    ]
+  },
+  {
+    "id": "a_proceso",
+    "route": "anchoveta",
+    "title": "Hidrolizado proteico",
+    "kind": "equipment",
+    "text": "La línea piloto incluyó molienda, cocción, un tanque con control de temperatura, filtración y un separador de tres fases. La fracción acuosa se secó por atomización con maltodextrina para obtener hidrolizado en polvo.",
+    "refs": [
+      "tech:D008:db40e86037afe422abb7",
+      "tech:D008:c28acbab54c68a88327e",
+      "tech:D008:3c82f7c98baec8512f21",
+      "tech:D008:d8849a9a7b7f93d82239"
+    ],
+    "anchors": [
+      "molidos por separado",
+      "tanque de hidrólisis",
+      "Tricanter",
+      "maltodextrina"
+    ],
+    "product": "Hidrolizado proteico de anchoveta",
+    "variant": "a_enzima"
+  },
+  {
+    "id": "a_polvo",
+    "route": "anchoveta",
+    "title": "Hidrolizado proteico",
+    "kind": "outcome",
+    "text": "El estudio reportó un rendimiento de 7,4 % de hidrolizado en polvo a partir de los residuos. Es un resultado de ese ensayo y requiere comprobarse con tus propios lotes antes de estimar producción.",
+    "refs": [
+      "tech:D008:436815124fb24307923b"
+    ],
+    "anchors": [
+      "hidrolizados en polvo de 7,4%"
+    ],
+    "yield_basis": {
+      "percent": 7.4,
+      "basis": "Hidrolizado en polvo reportado por el ensayo piloto de residuos frescos de anchoveta, tras separar y secar la fracción acuosa.",
+      "product": "Hidrolizado proteico",
+      "fresh_only": true
+    },
+    "product": "Hidrolizado proteico de anchoveta",
+    "variant": "a_enzima"
+  },
+  {
+    "id": "a_peptidos",
+    "route": "anchoveta",
+    "title": "Variante proteica con Alcalasa",
+    "kind": "process",
+    "text": "Una tesis ensayó una variante para obtener péptidos de residuos de anchoveta mediante hidrólisis con Alcalasa a 50 °C y separación por centrifugación. Es una variante de la ruta proteica.",
+    "refs": [
+      "tech:D009:fc508ad4aa49552b7aa4"
+    ],
+    "anchors": [
+      "Alcalasa",
+      "50°C",
+      "centrifugación"
+    ],
+    "pilot_priority": 2,
+    "equipment": [
+      "tanque con control térmico",
+      "centrífuga"
+    ],
+    "conditions": "Hidrólisis con Alcalasa a 50 °C en el ensayo citado.",
+    "product": "Hidrolizado proteico de anchoveta",
+    "technology": "Hidrólisis con Alcalasa y centrifugación",
+    "scale": "Laboratorio",
+    "steps": [
+      "Hidrólisis con Alcalasa",
+      "Centrifugación"
+    ]
+  },
+  {
+    "id": "a_aceite",
+    "route": "anchoveta",
+    "title": "Aceite crudo de anchoveta",
+    "kind": "process",
+    "text": "Otro estudio recuperó aceite crudo de residuos frescos mediante hidrólisis con Protamex y separación de la fracción grasa. Antes de ofrecerlo, habría que caracterizar la acidez y la oxidación. El aceite crudo del ensayo requiere validación para el uso previsto.",
+    "refs": [
+      "tech:D026:8aebed04fd1aa26e38f2",
+      "tech:D026:69ffc2b2251c3599a804"
+    ],
+    "anchors": [
+      "extracción de aceite crudo",
+      "acidez libre"
+    ],
+    "pilot_priority": 2,
+    "tested_states": [
+      "fresc"
+    ],
+    "equipment": [
+      "reactor de hidrólisis",
+      "separador de fase grasa"
+    ],
+    "conditions": "Hidrólisis enzimática con Protamex y separación de la fase grasa.",
+    "product": "Aceite crudo de anchoveta",
+    "technology": "Hidrólisis con Protamex y separación de grasa",
+    "scale": "Laboratorio",
+    "steps": [
+      "Hidrólisis con Protamex",
+      "Separación de la fase grasa"
+    ]
+  },
+  {
+    "id": "a_colageno",
+    "route": "anchoveta",
+    "title": "Colágeno de fracciones separadas",
+    "kind": "process",
+    "text": "Un estudio trabajó con espinas, espinazos y escamas procedentes de líneas de conserva y surimi. Para extraer colágeno usó descalcificación, desengrasado, extracción ácida, precipitación, diálisis y liofilización.",
+    "refs": [
+      "tech:D028:0d4e076dfced95947912",
+      "tech:D028:050243785a657dee76f2"
+    ],
+    "anchors": [
+      "espinas, espinazos",
+      "dializado y liofilizado"
+    ],
+    "pilot_priority": 1,
+    "equipment": [
+      "recipientes de acondicionamiento y extracción",
+      "equipo de diálisis",
+      "liofilizador"
+    ],
+    "conditions": "Residuos segregados de conserva o surimi. El estudio empleó extracción ácida y precipitación.",
+    "product": "Colágeno de fracciones separadas",
+    "technology": "Extracción ácida y diálisis",
+    "scale": "Laboratorio",
+    "steps": [
+      "Descalcificación",
+      "Desengrasado",
+      "Extracción ácida",
+      "Precipitación",
+      "Diálisis",
+      "Liofilización"
+    ]
+  },
+  {
+    "id": "u_polvo",
+    "route": "atun",
+    "title": "Biocalcio de hueso precocido",
+    "kind": "process",
+    "text": "Un estudio obtuvo polvo de biocalcio de huesos de atún precocidos. Usó sal y calor para retirar proteínas no colagénicas, una lipasa para desengrasar, y después secado y molienda. El resultado fue un polvo caracterizado en el estudio.",
+    "refs": [
+      "tech:D010:335db079d827527d86eb",
+      "tech:D010:20757ef610b63b380df0"
+    ],
+    "anchors": [
+      "Pre-cooked bone",
+      "ball milling machine"
+    ],
+    "pilot_priority": 2,
+    "tested_states": [
+      "precocido",
+      "precocida"
+    ],
+    "equipment": [
+      "recipiente con control térmico",
+      "sistema de secado",
+      "molino"
+    ],
+    "conditions": "Hueso precocido. Consultar el ensayo de pretratamiento y desengrasado con lipasa.",
+    "product": "Biocalcio de espinas de atún",
+    "technology": "Pretratamiento salino y desengrasado enzimático",
+    "scale": "Laboratorio",
+    "steps": [
+      "Hueso precocido",
+      "Pretratamiento con sal y calor",
+      "Desengrasado con lipasa",
+      "Secado",
+      "Molienda"
+    ]
+  },
+  {
+    "id": "u_param",
+    "route": "atun",
+    "title": "Biocalcio de hueso precocido",
+    "kind": "outcome",
+    "text": "El ensayo reportó un pretratamiento con 5 % de cloruro de sodio a 80 °C durante 150 minutos. Para desengrasar se ensayó una lipasa a 0,30 unidades por gramo de polvo de hueso durante dos horas. Son condiciones experimentales para hueso precocido.",
+    "refs": [
+      "tech:D010:5111931e787783b30e95"
+    ],
+    "anchors": [
+      "5% NaCl solution at 80",
+      "150 min",
+      "0.30 Unit/g"
+    ],
+    "product": "Biocalcio de espinas de atún",
+    "variant": "u_polvo"
+  },
+  {
+    "id": "m_usos",
+    "route": "anchoveta",
+    "title": "Aplicaciones en formulación alimentaria",
+    "kind": "application",
+    "text": "La literatura describe el hidrolizado en polvo como ingrediente potencial en salsas, preparados y panificación. Para evaluar ese segmento conviene presentar una muestra a formuladores y verificar sabor, solubilidad, especificaciones e interés de compra.",
+    "refs": [
+      "tech:D008:eef7e1f145e9125c0c4c"
+    ],
+    "anchors": [
+      "productos tradicionales",
+      "panadería"
+    ],
+    "product": "Hidrolizado proteico de anchoveta"
+  },
+  {
+    "id": "m_pienso",
+    "route": "anchoveta",
+    "title": "Ingredientes para piensos",
+    "kind": "application",
+    "text": "Una revisión describe el hidrolizado de pescado secado por atomización para aplicaciones en alimentos y piensos. Para explorar piensos, solicita al fabricante sus requisitos de composición, digestibilidad, estabilidad y volumen, y contrástalos con una muestra del ingrediente.",
+    "refs": [
+      "econ:D009:848a25c71ef6e3a345bd"
+    ],
+    "anchors": [
+      "aspersión en polvo (atomización)",
+      "aplicación en alimentos y piensos"
+    ],
+    "product": "Hidrolizado proteico de anchoveta"
+  },
+  {
+    "id": "m_suplementos",
+    "route": "anchoveta",
+    "title": "Ingredientes para suplementos",
+    "kind": "application",
+    "text": "La revisión también reporta el uso de hidrolizados de pescado en suplementos dietéticos y nutricionales. Para presentar un producto concreto, primero confirma los requisitos del mercado de destino y caracteriza composición, inocuidad y estabilidad.",
+    "refs": [
+      "econ:D009:4f905a0060dfe3cd154b"
+    ],
+    "anchors": [
+      "Los FPH se utilizan en los suplementos dietéticos"
+    ],
+    "product": "Hidrolizado proteico de anchoveta"
+  },
+  {
+    "id": "m_separacion",
+    "route": "anchoveta",
+    "title": "Fracción proteica para procesar",
+    "kind": "application",
+    "text": "Una revisión sectorial describe la centrifugación y la filtración para separar proteína, grasa y sólidos. Si el comprador requiere fracciones específicas, también describe microfiltración, ultrafiltración y nanofiltración como opciones de proceso.",
+    "refs": [
+      "econ:D038:bd74bdb22352c63ca597"
+    ],
+    "anchors": [
+      "centrifugation",
+      "ultra"
+    ],
+    "product": "Hidrolizado proteico de anchoveta"
+  },
+  {
+    "id": "m_costos",
+    "route": "anchoveta",
+    "title": "Evaluación económica del hidrolizado",
+    "kind": "market",
+    "text": "Una simulación industrial australiana encontró que el retorno depende del costo de la materia prima y del precio de venta del hidrolizado. Para evaluar una operación local hace falta cotizar insumos y equipos, y solicitar especificaciones y precio a compradores del producto concreto.",
+    "refs": [
+      "econ:D037:503c266a157e6a3a09a7",
+      "econ:D037:8ffa6953f0fec436de20"
+    ],
+    "anchors": [
+      "South Australia",
+      "purchase cost of raw material",
+      "selling price"
+    ],
+    "product": "Hidrolizado proteico de anchoveta"
+  },
+  {
+    "id": "m_peptonas",
+    "route": "anchoveta",
+    "title": "Seguimiento comercial de peptonas",
+    "kind": "market",
+    "text": "El arancel peruano contiene la partida 3504.00 para peptonas y otras materias proteínicas. Puede orientar una búsqueda comercial inicial. Hace falta confirmar la clasificación según el grado y la composición del producto.",
+    "refs": [
+      "econ:D013:c2108c8d8d66921da01e"
+    ],
+    "anchors": [
+      "3504.00 Peptonas"
+    ],
+    "product": "Hidrolizado proteico de anchoveta"
+  },
+  {
+    "id": "m_aceite",
+    "route": "anchoveta",
+    "title": "Mercado de aceite de pescado",
+    "kind": "market",
+    "text": "El Observatorio Europeo de Productos de la Pesca y la Acuicultura documenta la producción y el comercio de aceite de pescado. El informe describe el mercado agregado. Para el aceite crudo de tus residuos, valida qué grado aceptaría un comprador, cómo acreditarlo y cuánto pagaría.",
+    "refs": [
+      "econ:D030:053eeda2b1fe05642038"
+    ],
+    "anchors": [
+      "FISH OIL PRODUCTION AND TRADE FLOWS IN THE EU"
+    ],
+    "product": "Aceite crudo de anchoveta"
+  },
+  {
+    "id": "m_gelatina",
+    "route": "tilapia",
+    "title": "Seguimiento comercial de gelatina",
+    "kind": "market",
+    "text": "El arancel peruano identifica una categoría para gelatinas y sus derivados. Esa categoría sirve como punto de partida para buscar mercados y no aporta una rentabilidad para gelatina de tilapia.",
+    "refs": [
+      "econ:D013:c2108c8d8d66921da01e"
+    ],
+    "anchors": [
+      "3503.00.10.00"
+    ],
+    "product": "Gelatina de piel de tilapia"
+  },
+  {
+    "id": "t_usos",
+    "route": "tilapia",
+    "title": "Sectores de uso de la gelatina",
+    "kind": "application",
+    "text": "El estudio describe el uso general de gelatinas en alimentos, cosméticos y productos farmacéuticos. Para un primer contacto con formuladores de alimentos, caracteriza la fuerza de gel, la viscosidad y la inocuidad. Los grados cosmético y farmacéutico requieren validación específica.",
+    "refs": [
+      "tech:D002:1226ce2885aaec2674b3"
+    ],
+    "anchors": [
+      "indústrias de alimentos",
+      "farmacêuticas",
+      "cosméticas"
+    ],
+    "product": "Gelatina de piel de tilapia"
+  },
+  {
+    "id": "t_filtro",
+    "route": "tilapia",
+    "title": "Filtración y control de la extracción",
+    "kind": "equipment",
+    "text": "El ensayo por lotes mantuvo 50 ± 2 °C y pH 4,8–5,2 durante una hora. Luego filtró la solución al vacío. El protocolo permite evaluar la gelatina en solución. Si se quiere un producto seco, hay que elegir y validar su método de secado.",
+    "refs": [
+      "tech:D002:f0ddd836e7b11f7e867d"
+    ],
+    "anchors": [
+      "banho-maria",
+      "filtrada a vácuo"
+    ],
+    "product": "Gelatina de piel de tilapia",
+    "variant": "t_lote"
+  },
+  {
+    "id": "m_gel_norma",
+    "route": "tilapia",
+    "title": "Requisitos de presentación en Brasil",
+    "kind": "market",
+    "text": "La Portaria SDA 384 de Brasil recogida en el corpus define gelatina de pescado y contempla la denominación según su forma de presentación. Sirve como referencia comparativa para Brasil. Para comercializar en Perú, confirma las exigencias del grado y mercado elegidos.",
+    "refs": [
+      "econ:D021:41493b8c85a75cea06d6"
+    ],
+    "anchors": [
+      "gelatina de pescado",
+      "forma de apresentação"
+    ],
+    "product": "Gelatina de piel de tilapia"
+  },
+  {
+    "id": "u_usos",
+    "route": "atun",
+    "title": "Posible uso como fuente de calcio",
+    "kind": "application",
+    "text": "El artículo estudia el biocalcio de hueso de pescado como fuente potencial de calcio. Los fabricantes de ingredientes para suplementos son un segmento para explorar si se comprueba composición, inocuidad y aptitud del grado. El ensayo no confirma aceptación comercial.",
+    "refs": [
+      "tech:D010:87b1dc581bb5b09e83bc"
+    ],
+    "anchors": [
+      "biocalcium",
+      "calcium supplements",
+      "hydroxyapatite"
+    ],
+    "product": "Biocalcio de espinas de atún"
+  },
+  {
+    "id": "m_fosfato",
+    "route": "atun",
+    "title": "Contexto aduanero de fosfatos",
+    "kind": "market",
+    "text": "La partida 2835.26 del arancel peruano agrupa otros fosfatos de calcio. Es una referencia de búsqueda. Antes de usarla para este polvo hay que comprobar la clasificación por composición y grado.",
+    "refs": [
+      "econ:D013:230bc3b5876bceead31c"
+    ],
+    "anchors": [
+      "2835.26.00.00",
+      "fosfatos de calcio"
+    ],
+    "product": "Biocalcio de espinas de atún"
+  },
+  {
+    "id": "m_aceite_precio",
+    "route": "anchoveta",
+    "title": "Referencia de aceite para piensos",
+    "kind": "market",
+    "text": "Un boletín sectorial reportó USD 4 100 por tonelada para aceite de pescado de grado pienso junto a datos de mayo de 2026. Es una referencia histórica de ese grado. Para el aceite crudo ensayado se requiere cotización y caracterización independientes.",
+    "refs": [
+      "econ:D055:b75e0d93b9f9da244fd8"
+    ],
+    "anchors": [
+      "feed-grade fish oil",
+      "4 100 per tonne",
+      "May 2026"
+    ],
+    "product": "Aceite crudo de anchoveta"
+  },
+  {
+    "id": "u_calidad",
+    "route": "atun",
+    "title": "Calidad medida en el ensayo",
+    "kind": "outcome",
+    "text": "El estudio midió humedad, proteínas, lípidos, cenizas, calcio y fósforo del polvo de atún precocido. El polvo desengrasado del ensayo contenía 26,18 % de calcio y 14,51 % de fósforo. Son mediciones del estudio, pendientes de reproducir en tu materia prima.",
+    "refs": [
+      "tech:D010:4621c1024c3596cd3794",
+      "tech:D010:e689d2bc1b406b5e93f8"
+    ],
+    "anchors": [
+      "moisture, protein, fat, and ash",
+      "26.18%",
+      "14.51%"
+    ],
+    "product": "Biocalcio de espinas de atún",
+    "variant": "u_polvo"
+  },
+  {
+    "id": "a_calidad",
+    "route": "anchoveta",
+    "title": "Calidad medida en el ensayo",
+    "kind": "outcome",
+    "text": "En el polvo experimental de residuos de anchoveta se reportaron 42,34 % de proteína y 1,31 % de grasa, además de controles microbiológicos. Verifica tus lotes y los requisitos del segmento comprador.",
+    "refs": [
+      "tech:D008:436815124fb24307923b"
+    ],
+    "anchors": [
+      "42,34%",
+      "1,31%",
+      "análisis microbiológicos"
+    ],
+    "product": "Hidrolizado proteico de anchoveta",
+    "variant": "a_enzima"
+  }
+]

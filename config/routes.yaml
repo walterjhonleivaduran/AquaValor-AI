@@ -1,0 +1,21 @@
+tilapia:
+  title: Gelatina de piel de tilapia
+  species: [tilapia, oreochromis niloticus, oreochromis spp]
+  fraction: [piel, pele, skin, skins]
+  products: [gelatina, gelatin, gelatine]
+  terms: [tilapia skin gelatin, pele de tilápia gelatina, gelatina de piel de tilapia]
+  hs: "350300"
+anchoveta:
+  title: Hidrolizado proteico de anchoveta
+  species: [anchoveta, anchovy, anchoveta peruana, engraulis ringens]
+  fraction: [residuo, residuos, subproducto, subproductos, recorte, recortes, frames, waste, by-product, resíduos]
+  products: [hidrolizado, hidrolizados, hydrolysate, hydrolysates, hidrolisado, hidrolisados, péptidos, peptones]
+  terms: [anchoveta residuos frescos hidrolizado, "Engraulis ringens fish protein hydrolysate", anchovy by-product enzymatic hydrolysis]
+  hs: "350400"
+atun:
+  title: Biocalcio de espinas de atún
+  species: [atún, atun, tuna, thunnus, bonito listado, katsuwonus pelamis, skipjack, yellowfin]
+  fraction: [espina, espinas, hueso, huesos, bone, bones, osso, ossos]
+  products: [biocalcio, biocalcium, calcio, calcium, hidroxiapatita, hydroxyapatite]
+  terms: [espinas atún biocalcio, "tuna bone biocalcium calcium powder", tuna backbone hydroxyapatite]
+  hs: "283526"

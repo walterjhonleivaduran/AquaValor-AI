@@ -1,0 +1,427 @@
+[
+  {
+    "id": "Q01",
+    "split": "dev",
+    "domain": "tech",
+    "query": "¿Hay un piloto de Embrapa para extraer gelatina de piel de tilapia del Nilo?",
+    "qrels": [
+      {
+        "document": "tech:D001",
+        "locator": "p. 5",
+        "anchor": "extração"
+      },
+      {
+        "document": "tech:D001",
+        "locator": "p. 10",
+        "anchor": "Material e Métodos"
+      }
+    ]
+  },
+  {
+    "id": "Q02",
+    "split": "dev",
+    "domain": "tech",
+    "query": "¿Cómo conservó el estudio de propiedades funcionales los residuos de anchoveta antes de usarlos?",
+    "qrels": [
+      {
+        "document": "tech:D007",
+        "locator": "p. 2",
+        "anchor": "congelados"
+      }
+    ]
+  },
+  {
+    "id": "Q03",
+    "split": "dev",
+    "domain": "tech",
+    "query": "¿Se probó polvo de biocalcio de espina de atún para fortificar un brownie crocante?",
+    "qrels": [
+      {
+        "document": "tech:D013",
+        "locator": "p. 2",
+        "anchor": "Brownie cracker"
+      }
+    ]
+  },
+  {
+    "id": "Q04",
+    "split": "dev",
+    "domain": "econ",
+    "query": "¿Qué estudio hace una simulación conceptual de la producción industrial de hidrolizados de pescado?",
+    "qrels": [
+      {
+        "document": "econ:D037",
+        "locator": "p. 1",
+        "anchor": "Conceptual Process Simulation Software"
+      }
+    ]
+  },
+  {
+    "id": "Q05",
+    "split": "dev",
+    "domain": "econ",
+    "query": "¿Qué costos de capital compara el análisis simulado de producción de hidrolizados?",
+    "qrels": [
+      {
+        "document": "econ:D037",
+        "locator": "p. 3",
+        "anchor": "total capital investment"
+      }
+    ]
+  },
+  {
+    "id": "Q06",
+    "split": "dev",
+    "domain": "tech",
+    "query": "¿Qué operaciones incluyó la ruta experimental de Embrapa para las pieles de tilapia?",
+    "qrels": [
+      {
+        "document": "tech:D001",
+        "locator": "p. 11",
+        "anchor": "Liofilização"
+      }
+    ]
+  },
+  {
+    "id": "Q07",
+    "split": "test",
+    "domain": "tech",
+    "query": "¿Qué diferencias de conservación estudió Bordignon para la piel de tilapia destinada a gelatina?",
+    "qrels": [
+      {
+        "document": "tech:D002",
+        "locator": "p. 1",
+        "anchor": "25 °C"
+      },
+      {
+        "document": "tech:D002",
+        "locator": "p. 4",
+        "anchor": "em peles congeladas"
+      }
+    ]
+  },
+  {
+    "id": "Q08",
+    "split": "test",
+    "domain": "tech",
+    "query": "What pretreatments were compared for gelatin obtained from frozen and salted Nile tilapia skins?",
+    "qrels": [
+      {
+        "document": "tech:D002",
+        "locator": "p. 1",
+        "anchor": "congeladas"
+      },
+      {
+        "document": "tech:D002",
+        "locator": "p. 2",
+        "anchor": "conservadas"
+      }
+    ]
+  },
+  {
+    "id": "Q09",
+    "split": "test",
+    "domain": "tech",
+    "query": "¿Se ha usado gelatina de piel de tilapia para elaborar gominolas blandas?",
+    "qrels": [
+      {
+        "document": "tech:D004",
+        "locator": "Resumen 1",
+        "anchor": "gummy"
+      }
+    ]
+  },
+  {
+    "id": "Q10",
+    "split": "test",
+    "domain": "tech",
+    "query": "¿Se ha publicado una extracción de gelatina de piel de tilapia asistida por ultrasonido?",
+    "qrels": [
+      {
+        "document": "tech:D006",
+        "locator": "p. 1",
+        "anchor": "Ultrasound-Assisted"
+      },
+      {
+        "document": "tech:D006",
+        "locator": "p. 3",
+        "anchor": "ultrasonic bath"
+      },
+      {
+        "document": "tech:D006",
+        "locator": "p. 2",
+        "anchor": "ultrasound assistance"
+      }
+    ]
+  },
+  {
+    "id": "Q11",
+    "split": "test",
+    "domain": "tech",
+    "query": "¿Cómo definió el estudio con baño ultrasónico el rendimiento de gelatina seca?",
+    "qrels": [
+      {
+        "document": "tech:D006",
+        "locator": "p. 3",
+        "anchor": "dry gelatin obtained per 100 g"
+      },
+      {
+        "document": "tech:D006",
+        "locator": "p. 1",
+        "anchor": "55% dry gelatin"
+      }
+    ]
+  },
+  {
+    "id": "Q12",
+    "split": "test",
+    "domain": "tech",
+    "query": "¿Existe un ensayo piloto que compare anchoveta entera con los residuos frescos para producir hidrolizado?",
+    "qrels": [
+      {
+        "document": "tech:D008",
+        "locator": "p. 1",
+        "anchor": "residuos frescos"
+      },
+      {
+        "document": "tech:D008",
+        "locator": "p. 2",
+        "anchor": "planta piloto"
+      },
+      {
+        "document": "tech:D008",
+        "locator": "p. 6",
+        "anchor": "residuos frescos"
+      }
+    ]
+  },
+  {
+    "id": "Q13",
+    "split": "test",
+    "domain": "tech",
+    "query": "¿Qué fracciones y rendimientos reporta la hidrólisis piloto de residuos de anchoveta?",
+    "qrels": [
+      {
+        "document": "tech:D008",
+        "locator": "p. 1",
+        "anchor": "58,8 %"
+      },
+      {
+        "document": "tech:D008",
+        "locator": "p. 6",
+        "anchor": "fracciones"
+      }
+    ]
+  },
+  {
+    "id": "Q14",
+    "split": "test",
+    "domain": "tech",
+    "query": "¿Qué enzima empleó la tesis de reaprovechamiento de residuos de anchoveta de Huaura?",
+    "qrels": [
+      {
+        "document": "tech:D009",
+        "locator": "p. 12",
+        "anchor": "Alcalasa"
+      },
+      {
+        "document": "tech:D009",
+        "locator": "p. 15",
+        "anchor": "Alcalasa"
+      }
+    ]
+  },
+  {
+    "id": "Q15",
+    "split": "test",
+    "domain": "tech",
+    "query": "¿Dónde se obtuvieron las muestras de los residuos de anchoveta para la tesis comparativa de péptidos?",
+    "qrels": [
+      {
+        "document": "tech:D009",
+        "locator": "p. 12",
+        "anchor": "Huaura"
+      }
+    ]
+  },
+  {
+    "id": "Q16",
+    "split": "test",
+    "domain": "tech",
+    "query": "¿Cómo se midió el tamaño medio de partícula del biocalcio de hueso de atún precocido?",
+    "qrels": [
+      {
+        "document": "tech:D010",
+        "locator": "p. 4",
+        "anchor": "laser particle size analyzer"
+      },
+      {
+        "document": "tech:D010",
+        "locator": "p. 3",
+        "anchor": "fine particle size"
+      },
+      {
+        "document": "tech:D010",
+        "locator": "p. 1",
+        "anchor": "smaller particle sizes"
+      }
+    ]
+  },
+  {
+    "id": "Q17",
+    "split": "test",
+    "domain": "tech",
+    "query": "¿Se evaluó cloruro de sodio como pretratamiento en la producción de biocalcio de espinas de atún precocidas?",
+    "qrels": [
+      {
+        "document": "tech:D010",
+        "locator": "p. 1",
+        "anchor": "Sodium Chloride Pretreatment"
+      },
+      {
+        "document": "tech:D010",
+        "locator": "p. 4",
+        "anchor": "Non-Collagenous"
+      }
+    ]
+  },
+  {
+    "id": "Q18",
+    "split": "test",
+    "domain": "tech",
+    "query": "¿Qué menciona el estudio de huesos del bonito listado sobre calcio y fósforo como biomaterial?",
+    "qrels": [
+      {
+        "document": "tech:D012",
+        "locator": "p. 2",
+        "anchor": "phosphorus levels"
+      },
+      {
+        "document": "tech:D012",
+        "locator": "p. 3",
+        "anchor": "mineral-rich biomaterial"
+      },
+      {
+        "document": "tech:D012",
+        "locator": "p. 1",
+        "anchor": "calcium and phosphorus"
+      }
+    ]
+  },
+  {
+    "id": "Q19",
+    "split": "test",
+    "domain": "econ",
+    "query": "¿Qué norma brasileña establece identidad y calidad de gelatina hidrolizada comestible y colágeno?",
+    "qrels": [
+      {
+        "document": "econ:D021",
+        "locator": "p. 1",
+        "anchor": "gelatina hidrolisada"
+      },
+      {
+        "document": "econ:D021",
+        "locator": "p. 2",
+        "anchor": "colágeno comestíveis"
+      },
+      {
+        "document": "econ:D021",
+        "locator": "p. 3",
+        "anchor": "colágeno comestíveis"
+      }
+    ]
+  },
+  {
+    "id": "Q20",
+    "split": "test",
+    "domain": "econ",
+    "query": "¿Qué requisitos exige el reglamento brasileño de gelatina comestible a proveedores?",
+    "qrels": [
+      {
+        "document": "econ:D021",
+        "locator": "p. 4",
+        "anchor": "requisitos estabelecidos"
+      }
+    ]
+  },
+  {
+    "id": "Q21",
+    "split": "test",
+    "domain": "econ",
+    "query": "¿En qué subpartida del arancel peruano se clasifican los demás fosfatos de calcio distintos del dicálcico?",
+    "qrels": [
+      {
+        "document": "econ:D013",
+        "locator": "p. 76",
+        "anchor": "Los demás fosfatos de calcio"
+      }
+    ]
+  },
+  {
+    "id": "Q22",
+    "split": "test",
+    "domain": "econ",
+    "query": "¿Qué revisión trata equipos y costos energéticos de producir hidrolizados de pescado?",
+    "qrels": [
+      {
+        "document": "econ:D038",
+        "locator": "p. 1",
+        "anchor": "major energy costs"
+      },
+      {
+        "document": "econ:D038",
+        "locator": "p. 2",
+        "anchor": "save or recover"
+      }
+    ]
+  },
+  {
+    "id": "Q23",
+    "split": "test",
+    "domain": "econ",
+    "query": "¿Qué discusión existe sobre concentración y deshidratación para ahorrar energía en hidrolizados?",
+    "qrels": [
+      {
+        "document": "econ:D038",
+        "locator": "p. 4",
+        "anchor": "water removal by concentration"
+      },
+      {
+        "document": "econ:D038",
+        "locator": "p. 10",
+        "anchor": "before drying"
+      }
+    ]
+  },
+  {
+    "id": "Q24",
+    "split": "test",
+    "domain": "tech",
+    "query": "O ultrassom foi usado no método de extração de gelatina de pele de tilápia?",
+    "qrels": [
+      {
+        "document": "tech:D006",
+        "locator": "p. 3",
+        "anchor": "ultrasonic bath"
+      }
+    ]
+  },
+  {
+    "id": "Q25",
+    "split": "test",
+    "domain": "tech",
+    "query": "How did skipjack tuna bone samples relate to potential dental remineralization?",
+    "qrels": [
+      {
+        "document": "tech:D012",
+        "locator": "p. 1",
+        "anchor": "remineralization of teeth"
+      },
+      {
+        "document": "tech:D012",
+        "locator": "p. 3",
+        "anchor": "mineral-rich biomaterial"
+      }
+    ]
+  }
+]

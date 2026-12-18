@@ -1,0 +1,122 @@
+[
+  {
+    "id": "M1",
+    "split": "desarrollo",
+    "query": "Tengo una planta procesadora de tilapia y diariamente desecho la piel. ¿Cómo podría aprovecharla, qué equipos necesitaría y qué condiciones de procesamiento se recomiendan?",
+    "expected": [
+      "process",
+      "equipment",
+      "parameters",
+      "recommend"
+    ]
+  },
+  {
+    "id": "M2",
+    "split": "desarrollo",
+    "query": "Mi empresa genera 500 kg diarios de residuos de anchoveta. Quiero desarrollar un producto de valor comercial. ¿Qué alternativas tengo, quiénes podrían comprar estos productos y cuál me recomendarías evaluar primero?",
+    "expected": [
+      "options",
+      "buyers",
+      "recommend"
+    ]
+  },
+  {
+    "id": "M3",
+    "split": "desarrollo",
+    "query": "Dispongo de huesos de atún y quiero producir biocalcio. ¿Cuánto tendría que invertir y qué información necesito para determinar si este negocio sería rentable en Perú?",
+    "expected": [
+      "investment",
+      "profitability"
+    ]
+  },
+  {
+    "id": "D1",
+    "split": "desarrollo",
+    "query": "En Piura proceso 200 kg por día de recortes frescos de anchoveta. ¿Cuánto polvo habría en un escenario con el rendimiento piloto y a qué tipo de cliente se lo ofrecería?",
+    "expected": [
+      "quantity",
+      "buyers"
+    ]
+  },
+  {
+    "id": "D2",
+    "split": "desarrollo",
+    "query": "Tengo piel de tilapia congelada, cuento con un tanque con agitación y no tengo ultrasonido. ¿Qué variante me conviene probar y qué equipamiento faltaría?",
+    "expected": [
+      "options",
+      "equipment",
+      "recommend"
+    ]
+  },
+  {
+    "id": "D3",
+    "split": "desarrollo",
+    "query": "¿Qué diferencias de temperatura, tiempo y equipos se documentan entre la gelatina por ultrasonido y la obtenida por lotes de piel de tilapia?",
+    "expected": [
+      "options",
+      "parameters",
+      "equipment"
+    ]
+  },
+  {
+    "id": "D4",
+    "split": "desarrollo",
+    "query": "¿Qué tamaño de malla se usó para tamizar el polvo de huesos de bonito listado en el estudio de biocalcio?",
+    "expected": [
+      "novel"
+    ]
+  },
+  {
+    "id": "D5",
+    "split": "desarrollo",
+    "query": "¿Qué datos tengo que registrar para saber si vender gelatina de piel de tilapia sería un negocio rentable en Pisco? Solo cuento con S/ 15 000.",
+    "expected": [
+      "profitability"
+    ]
+  },
+  {
+    "id": "D6",
+    "split": "desarrollo",
+    "query": "¿Qué rendimiento de biocalcio obtendría en mi planta con dos toneladas semanales de huesos de atún sin que te diga su estado ni la composición?",
+    "expected": [
+      "quantity"
+    ]
+  },
+  {
+    "id": "R1",
+    "split": "reserva",
+    "query": "Planeo desviar 1,2 toneladas por semana de residuos de anchoveta. Si aplicara el resultado experimental de hidrolizado en polvo, ¿cuántos kilos serían y qué debería verificar antes de buscar clientes?",
+    "expected": [
+      "quantity",
+      "buyers"
+    ]
+  },
+  {
+    "id": "R2",
+    "split": "reserva",
+    "query": "En Lima solo tengo un baño de agua y carezco de liofilizador. Con piel salada de tilapia, ¿por dónde empiezo, qué proceso evitarías y qué debería medir?",
+    "expected": [
+      "process",
+      "options",
+      "recommend"
+    ]
+  },
+  {
+    "id": "R3",
+    "split": "reserva",
+    "query": "¿En qué tiempo y a qué temperatura se secaron en horno los huesos antes de la molienda en el estudio de biocalcio de bonito listado con ratas?",
+    "expected": [
+      "novel"
+    ]
+  },
+  {
+    "id": "R4",
+    "split": "reserva",
+    "query": "Si quiero recuperar aceite crudo de recortes de anchoveta en Coishco, ¿quién me lo compraría hoy y cuánto tendría que invertir en maquinaria?",
+    "expected": [
+      "buyers",
+      "investment",
+      "equipment"
+    ]
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "scope": "Extracción de etiquetas e identificadores para las tres rutas.",
+  "download_date": "2026-12-16",
+  "asfis": {
+    "file": "asfis.csv",
+    "sha256": "170d69837fc3ff002901603c51b5e5695b62bf0bb51ef2bceeca2a1fa9f9f346",
+    "rows": 3,
+    "revision": "3743eb4f4eef6e219555aae33b4ba86953f97e5c",
+    "source_sha256": "2f88e063d223c8ae1901f7b8c39c7409b16be1745e22c748678f4f477e48b104",
+    "source": "FAO, FIGIS Reference Data",
+    "terms": "https://www.fao.org/contact-us/terms/en/"
+  },
+  "worms": {
+    "file": "worms.csv",
+    "sha256": "87b62287c1af196bb94b051831ff276ed155ca09581b30bb3fe2b84fdd1d4ac4",
+    "rows": 3,
+    "records": {
+      "Oreochromis niloticus": {
+        "modified": "2017-10-23T04:16:08.283Z",
+        "sha256": "a8de1855116dcf8720290867e438e164bb449c94d1392a6221a7f1ee1e9568e2",
+        "citation": "Froese, R. and D. Pauly. Editors. (2026). FishBase. Oreochromis niloticus (Linnaeus, 1758). Accessed through: World Register of Marine Species at: https://www.marinespecies.org/aphia.php?p=taxdetails&id=293639 on 2026-12-16"
+      },
+      "Engraulis ringens": {
+        "modified": "2008-01-15T17:27:08.177Z",
+        "sha256": "1ebdb3b5159b0b05fbfb30172bd9cf576753711eeb3e4999d48b378280e1ec87",
+        "citation": "Froese, R. and D. Pauly. Editors. (2026). FishBase. Engraulis ringens Jenyns, 1842. Accessed through: World Register of Marine Species at: https://www.marinespecies.org/aphia.php?p=taxdetails&id=272287 on 2026-12-16"
+      },
+      "Katsuwonus pelamis": {
+        "modified": "2008-01-15T17:27:08.177Z",
+        "sha256": "24099264e5ba71a3061ec580963c90a647bd5c5065e1f25d5aaa1ff726726f98",
+        "citation": "Froese, R. and D. Pauly. Editors. (2026). FishBase. Katsuwonus pelamis (Linnaeus, 1758). Accessed through: World Register of Marine Species at: https://www.marinespecies.org/aphia.php?p=taxdetails&id=127018 on 2026-12-16"
+      }
+    },
+    "terms": "https://www.marinespecies.org/usersrequest.php"
+  },
+  "agrovoc": {
+    "file": "agrovoc.csv",
+    "sha256": "5e4f1d4665381442b4fb247ef964160ad4a6167a77d38da91371320e39aa9f3e",
+    "rows": 1,
+    "license": "CC BY 3.0 IGO (EN y ES)",
+    "query_sha256": {
+      "en": "a9da89a645fccd570778c4c7ab3363b1db310d8349b0bda90bf82b26a0bbe960",
+      "es": "981cb7b46904a53abab1dc880c41de482cdcdee41703c4b3d418f1a02dc2a483"
+    },
+    "terms": "https://aims.fao.org/standards/agrovoc/access-agrovoc"
+  },
+  "chebi": {
+    "file": "chebi.csv",
+    "sha256": "c9b8145aaef2f53869794077bb98811e3250b5da994c7ab6b82539c69c801663",
+    "rows": 2,
+    "license": "CC BY 4.0",
+    "query_sha256": {
+      "CHEBI:29108": "45fcfb65a7e673e7702892d517a5ad402155cbd7b156971ef436bf95dc4d4d33",
+      "CHEBI:26710": "3f327713638f5617a2fecbcf311e236aea379d1a3d4542847a198f3c7cde02ff"
+    },
+    "terms": "https://www.ebi.ac.uk/chebi/about"
+  }
+}

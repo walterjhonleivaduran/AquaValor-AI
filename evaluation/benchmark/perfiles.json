@@ -1,0 +1,116 @@
+[
+  {
+    "id": "P01",
+    "query": "Dispongo de 30 kg de piel de tilapia congelada en Piura y un secador.",
+    "gold": {
+      "species": "tilapia",
+      "quantity_value": 30,
+      "quantity_unit": "kg",
+      "state": "congelada",
+      "location": "Piura",
+      "equipment": "secador"
+    }
+  },
+  {
+    "id": "P02",
+    "query": "Tengo 2 t de espinas de atún al mes en Coishco.",
+    "gold": {
+      "species": "atún",
+      "fraction": "espinas",
+      "frequency": "al mes",
+      "quantity_value": 2,
+      "quantity_unit": "t",
+      "location": "Coishco"
+    }
+  },
+  {
+    "id": "P03",
+    "query": "¿Cómo aprovecho residuos frescos de anchoveta a escala piloto?",
+    "gold": {
+      "species": "anchoveta",
+      "fraction": "residuos",
+      "state": "frescos",
+      "scale": "escala piloto"
+    }
+  },
+  {
+    "id": "P04",
+    "query": "Piel de tilapia, presupuesto PEN 450.",
+    "gold": {
+      "species": "tilapia",
+      "fraction": "Piel",
+      "budget": 450,
+      "currency": "PEN"
+    }
+  },
+  {
+    "id": "P05",
+    "query": "Busco biocalcio para mi proyecto.",
+    "gold": {
+      "goal": "biocalcio",
+      "species": null
+    }
+  },
+  {
+    "id": "P06",
+    "query": "¿Qué puedo producir sin centrífuga?",
+    "gold": {
+      "equipment": "centrífuga",
+      "constraints": "sin centrífuga"
+    }
+  },
+  {
+    "id": "P07",
+    "query": "Hay 75 kg de bonito listado precocido.",
+    "gold": {
+      "quantity_value": 75,
+      "quantity_unit": "kg",
+      "species": "bonito listado",
+      "state": "precocido"
+    }
+  },
+  {
+    "id": "P08",
+    "query": "El reactor opera a escala industrial en Pisco.",
+    "gold": {
+      "equipment": "reactor",
+      "scale": "escala industrial",
+      "location": "Pisco"
+    }
+  },
+  {
+    "id": "P09",
+    "query": "Tenho resíduos frescos de anchoveta.",
+    "gold": {
+      "species": "anchoveta",
+      "state": "frescos"
+    }
+  },
+  {
+    "id": "P10",
+    "query": "Tengo un lote de 2,5 toneladas de recorte.",
+    "gold": {
+      "quantity_value": 2.5,
+      "quantity_unit": "toneladas",
+      "fraction": "recorte"
+    }
+  },
+  {
+    "id": "P11",
+    "query": "Quiero analizar gelatina con USD 2000 de presupuesto.",
+    "gold": {
+      "goal": "gelatina",
+      "currency": "USD",
+      "budget": 2000
+    }
+  },
+  {
+    "id": "P12",
+    "query": "¿Qué ruta puedo usar?",
+    "gold": {
+      "species": null,
+      "quantity_value": null,
+      "equipment": null
+    }
+  }
+]

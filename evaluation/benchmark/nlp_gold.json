@@ -1,0 +1,162 @@
+[
+  {
+    "doc": "D002",
+    "page": 1,
+    "lang": "pt",
+    "anchor": "Um dos lotes foi congelado",
+    "extent": 105,
+    "gold": [
+      [
+        "congelado",
+        "condition"
+      ],
+      [
+        "salgado",
+        "condition"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "doc": "D002",
+    "page": 1,
+    "lang": "pt",
+    "anchor": "Extraiu-se a gelatina em banho-maria",
+    "extent": 109,
+    "gold": [
+      [
+        "gelatina",
+        "product"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "doc": "D006",
+    "page": 1,
+    "lang": "en",
+    "anchor": "ultrasound-assisted extraction following",
+    "extent": 145,
+    "gold": [
+      [
+        "extraction",
+        "process"
+      ],
+      [
+        "gelatin",
+        "product"
+      ]
+    ],
+    "relations": [
+      [
+        "extraction",
+        "produce",
+        "gelatin"
+      ]
+    ]
+  },
+  {
+    "doc": "D008",
+    "page": 1,
+    "lang": "es",
+    "anchor": "Se realizó la hidrólisis enzimática",
+    "extent": 142,
+    "gold": [
+      [
+        "hidrólisis",
+        "process"
+      ],
+      [
+        "residuos",
+        "fraction"
+      ],
+      [
+        "frescos",
+        "condition"
+      ],
+      [
+        "anchoveta",
+        "species"
+      ],
+      [
+        "anchoveta",
+        "species"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "doc": "D009",
+    "page": 12,
+    "lang": "es",
+    "anchor": "la enzima Alcalasa",
+    "extent": 100,
+    "gold": [
+      [
+        "Alcalasa",
+        "substance"
+      ],
+      [
+        "hidrolisis",
+        "process"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "doc": "D010",
+    "page": 1,
+    "lang": "en",
+    "anchor": "Biocalcium from Pre-Cooked Tuna Bone",
+    "extent": 109,
+    "gold": [
+      [
+        "Biocalcium",
+        "product"
+      ],
+      [
+        "Tuna",
+        "species"
+      ],
+      [
+        "Bone",
+        "fraction"
+      ],
+      [
+        "Sodium Chloride",
+        "substance"
+      ],
+      [
+        "Pre-Cooked",
+        "condition"
+      ],
+      [
+        "Defatting",
+        "process"
+      ]
+    ],
+    "relations": []
+  },
+  {
+    "doc": "D012",
+    "page": 2,
+    "lang": "en",
+    "anchor": "A total of 500 g skipjack tuna bones",
+    "extent": 45,
+    "gold": [
+      [
+        "skipjack",
+        "species"
+      ],
+      [
+        "tuna",
+        "species"
+      ],
+      [
+        "bones",
+        "fraction"
+      ]
+    ],
+    "relations": []
+  }
+]

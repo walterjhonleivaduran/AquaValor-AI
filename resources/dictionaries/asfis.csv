@@ -1,0 +1,4 @@
+id,category,route,scientific_name,name_en,name_es,source_url
+SKJ,species,atun,Katsuwonus pelamis,Skipjack tuna,Listado,https://raw.githubusercontent.com/openfigis/RefData/3743eb4f4eef6e219555aae33b4ba86953f97e5c/species/CL_FI_SPECIES_ITEM.csv
+VET,species,anchoveta,Engraulis ringens,Anchoveta(=Peruvian anchovy),Anchoveta,https://raw.githubusercontent.com/openfigis/RefData/3743eb4f4eef6e219555aae33b4ba86953f97e5c/species/CL_FI_SPECIES_ITEM.csv
+TLN,species,tilapia,Oreochromis niloticus,Nile tilapia,Tilapia del Nilo,https://raw.githubusercontent.com/openfigis/RefData/3743eb4f4eef6e219555aae33b4ba86953f97e5c/species/CL_FI_SPECIES_ITEM.csv
